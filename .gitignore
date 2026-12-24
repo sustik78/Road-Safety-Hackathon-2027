@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Model weights and YOLO run outputs (downloaded, not part of the repo)
+*.pt
+*.onnx
+runs/
+weights/
+
+# User videos and uploads (never commit personal video)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+uploads/
+nazardoori_uploads/
+
+# Exports and archives
+*.zip
+*.pdf
+
+# Freebuff Desktop project metadata
+.freebuff/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

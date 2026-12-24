@@ -1,0 +1,10 @@
+# NazarDoori AI - Python dependencies
+streamlit>=1.50
+opencv-python>=4.8
+ultralytics>=8.3
+pandas>=2.0
+numpy>=1.26
+folium>=0.15
+reportlab>=4.0
+pillow>=10.0
+pytest>=8.0
